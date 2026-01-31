@@ -1,22 +1,25 @@
-// playwright.config.js
-const { defineConfig } = require('@playwright/test');
+const { defineConfig, devices } = require('@playwright/test');
 
 module.exports = defineConfig({
   testDir: './tests',
-
-  timeout: 30 * 1000,
-
-  retries: 0,
-
- use: {
-  headless: true,   
-  viewport: { width: 1280, height: 720 },
-  actionTimeout: 20 * 1000,
-},
-
-
+  fullyParallel: false,
+  forbidOnly: !!process.env.CI,
+  retries: process.env.CI ? 2 : 0,
+  workers: 1,
   reporter: [
-    ['html', { open: 'never' }],
-    ['./custom-reporter.js']
+    ['./custom-reporter.js'],
+    ['html']
+  ],
+  use: {
+    baseURL: 'https://tamil.changathi.com/',
+    trace: 'on-first-retry',
+    screenshot: 'only-on-failure',
+  },
+
+  projects: [
+    {
+      name: 'chromium',
+      use: { ...devices['Desktop Chrome'] },
+    },
   ],
 });
