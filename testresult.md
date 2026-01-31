@@ -1,415 +1,419 @@
 # Test Results
 
-**Generated:** 1/31/2026, 6:30:00 PM
+**Generated:** 1/31/2026, 11:01:05 PM
 
 **Total Tests:** 34
-**Passed:** 14 | **Failed:** 20
+**Passed:** 22 | **Failed:** 12
 
 ---
 
-## Test 28
+## Neg_Fun_0001
 
-**Input:** da semma gethu pa
+**Input:** ID irukkaa unnadaa? NIC number correct aa paaththiya?
 
-**Expert Output:** டா செம்ம கெத்து பா
+**Expert Output:** ID இருக்கா உன்னடா? NIC number correct ஆ பாத்தியா?
 
-**Actual Output:** Error occurred
+**Actual Output:** ஈத் இருக்கா உன்னடா? நிக் நம்பர் கரெக்ட் ஆ பாத்தியா?
 
 **Result:** FAIL
 
 ---
 
-## Test 27
+## Neg_Fun_0002
 
-**Input:** machan mass scene da
+**Input:** naan indru office poy velai mudichittu saayankaalam friends santhikaponan
 
-**Expert Output:** மச்சன் மாஸ் ஸ்சீன் டா
+**Expert Output:** நான் இன்று office போய் வேலை முடிச்சிட்டு சாயங்காலம் friends சந்திக்கபோனான்
 
-**Actual Output:** Error occurred
-
-**Result:** FAIL
-
----
-
-## Test 25
-
-**Input:** naanschoolkupoguren
-
-**Expert Output:** நானஸ்கூல்குபோகுறேன்
-
-**Actual Output:** Error occurred
+**Actual Output:** நான் இன்று ஆபீஸ் போய் வேலை முடிச்சிட்டு சாயங்காலம் பிரிஎண்ட்ஸ் சந்திக்கபோனான்
 
 **Result:** FAIL
 
 ---
 
-## Test 26
+## Neg_Fun_0003
 
-**Input:** vanakkameppidiirukinga
+**Input:** kajan enakku RS.5000 kadanaka thanthan
 
-**Expert Output:** வனக்கமெப்பிடிஇருகிங்க
+**Expert Output:** கஜன் எனக்கு RS.5000 கடனாக தந்தான்
 
-**Actual Output:** Error occurred
+**Actual Output:** கஜன் எனக்கு ரஸ்.௫௦௦௦ கடனாக தந்தான்
 
 **Result:** FAIL
 
 ---
 
-## Test 31
+## Neg_Fun_0004
 
-**Input:** NAAN School Ku PoGuReN
+**Input:** naan Colombo poka vendum
 
-**Expert Output:** நான் ஸ்கூல் கு போகுறேன்
+**Expert Output:** நான் Colombo போக வேண்டும்
 
-**Actual Output:** நான் ஸ்கூல் கு போகுறேன்
+**Actual Output:** நான் கொலோம்போ போக வேண்டும்
+
+**Result:** FAIL
+
+---
+
+## Neg_Fun_0005
+
+**Input:** enaku 5 pensil venum
+
+**Expert Output:** எனக்கு 5 பென்சில் வேணும்
+
+**Actual Output:** எனக்கு ௫ பென்சில் வேணும்
+
+**Result:** FAIL
+
+---
+
+## Neg_Fun_0006
+
+**Input:** naan indru kadakku poy thinks vendikondu vanthen
+
+**Expert Output:** நான் இன்று கடைக்கு போய் thinks வேண்டிக்கொண்டு வந்தேன்
+
+**Actual Output:** நான் இன்று கடைக்கு போய் தினக்ஸ் வேண்டிக்கொண்டு vanthen
+
+**Result:** FAIL
+
+---
+
+## Neg_Fun_0007
+
+**Input:** N/A
+
+**Expert Output:** N/A
+
+**Actual Output:** நீ காலையில் சாப்பாடு சாப்பிடாம சீக்கிரம் வெளில கெளம்பி
+போனால் உடம்பு ரொம்ப வெசாக் ஆகிடும், அதனால கொஞ்சம் 
+நேரத்தில் சாப்பிட்டு அப்புறம் போகலாம் னு அப்பா உனக்கு சொல்ல சொன்னார்
+
+**Result:** FAIL
+
+---
+
+## Neg_Fun_0008
+
+**Input:** N/A
+
+**Expert Output:** N/A
+
+**Actual Output:** இன்று காலை ௧௦.௦௦ மணி முதல் ௧௧.௩௦ மணி வரை நான் வீட்டில்
+இருந்தால் போதுமா?, அந்த நேரத்துல கொஞ்சம் உதவி செய்தால் சரிதனே
+
+**Result:** FAIL
+
+---
+
+## Neg_Fun_0009
+
+**Input:** nee innum 30 nimidathikul vandhaal naangal ellarum sernthu pokalam
+
+**Expert Output:** நீ  இன்னும் 30 நிமிடத்திற்குள் வந்தால் நாங்கள் எல்லாரும் சேர்ந்து போகலாம்
+
+**Actual Output:** நீ இன்னும் ௩௦ நிமிடத்திற்குள் வந்தால் நாங்கள் எல்லாரும் சேர்ந்து போகலாம்
+
+**Result:** FAIL
+
+---
+
+## Neg_Fun_0010
+
+**Input:** N/A
+
+**Expert Output:** N/A
+
+**Actual Output:** நீ கொஞ்சம் சீக்கிரம் ரிப்ளை பண்ணுவாயா, ரொம்ப
+ முக்கியமான விஷயம் நான் சொல்லணும்
+
+**Result:** FAIL
+
+---
+
+## Pos_Fun_0001
+
+**Input:** naan veetukku pokavila
+
+**Expert Output:** நான் வீட்டுக்கு போகவில்லை
+
+**Actual Output:** நான் வீட்டுக்கு pokavila
+
+**Result:** FAIL
+
+---
+
+## Pos_Fun_0002
+
+**Input:** avanukku sapadu vendum
+
+**Expert Output:** அவனுக்கு சாப்பாடு வேண்டும்
+
+**Actual Output:** அவனுக்கு சாப்பாடு வேண்டும்
 
 **Result:** PASS
 
 ---
 
-## Test 30
+## Pos_Fun_0003
 
-**Input:** naan    school   ku    poguren
+**Input:** naan veetukku pokavila ennenil mazhai peikirathu
 
-**Expert Output:** நான்    ஸ்கூல்   கு    போகுறேன்
+**Expert Output:** நான் வீட்டுக்கு போகவில்லை ஏன்னெனில் மழை பெய்கிறது
 
-**Actual Output:** நான்    ஸ்கூல்   கு    போகுறேன்
-
-**Result:** PASS
-
----
-
-## Test 32
-
-**Input:** naan@ school# ku% poguren&
-
-**Expert Output:** நான்@ ஸ்கூல்# கு% போகுறேன்&
-
-**Actual Output:** நான்@ ஸ்கூல்# கு% போகுறேன்&
+**Actual Output:** நான் வீட்டுக்கு போகவில்லை ஏன்னெனில் மழை பெய்கிறது
 
 **Result:** PASS
 
 ---
 
-## Test 33
+## Pos_Fun_0004
 
-**Input:** avan padikka poraan
+**Input:** avan vanthal naan varuven
 
-**Expert Output:** அவன் படிக்க போறான்
+**Expert Output:** அவன் வந்தால் நான் வருவேன்
 
-**Actual Output:** அவன் படிக்க போறான்
-
-**Result:** PASS
-
----
-
-## Test 34
-
-**Input:** naan... avan...
-
-**Expert Output:** நான்... அவன்...
-
-**Actual Output:** நான்... அவன்...
+**Actual Output:** அவன் வந்தால் நான் வருவேன்
 
 **Result:** PASS
 
 ---
 
-## Test 1
+## Pos_Fun_0005
 
-**Input:** naan school ku poguren
+**Input:** appa eppdi irukirar?
 
-**Expert Output:** நான் ஸ்கூல் கு போகுறேன்
+**Expert Output:** அப்பா எப்படி இருக்கிறார்?
 
-**Actual Output:** நான் ஸ்கூல் கு போகுறேன்
-
-**Result:** PASS
-
----
-
-## Test 2
-
-**Input:** naan saapitaen
-
-**Expert Output:** நான் சாப்பிட்டேன்
-
-**Actual Output:** Error occurred
-
-**Result:** FAIL
-
----
-
-## Test 3
-
-**Input:** naan naalai varuvean
-
-**Expert Output:** நான் நாளை வருவேன்
-
-**Actual Output:** நான் நாளை வருவேன்
+**Actual Output:** அப்பா எப்படி இருக்கிறார்?
 
 **Result:** PASS
 
 ---
 
-## Test 4
+## Pos_Fun_0006
 
-**Input:** naan veetirunthu vanthaen aanaal yaar um illai
+**Input:** ankei nillu
 
-**Expert Output:** நான் வீட்டிருந்து வந்தேன் ஆனால் யார் உம் இல்லை
+**Expert Output:** அங்கேய் நில்லு
 
-**Actual Output:** Error occurred
-
-**Result:** FAIL
-
----
-
-## Test 29
-
-**Input:** naan oru naal oru oor ku ponen ange romba azhagana idam irundhathu andha oorla niraiya makkal nalla irunthanga ellarum nalla varravaetranga aanal oru problem indha oor la sila peruku thanglish theriyala adhanala avanga enna solluranga nu puriyala appo thaan enakku thamizh la pesanum nu thonuchu adhukku nalla practice venumnu nenachen adhaan ippo intha website la practice senji paakkuren
-
-**Expert Output:** நான் ஒரு நாள் ஒரு ஊர் கு போனேன் அங்கே ரொம்ப அழகன இடம் இருந்தது அந்த ஊர்ல நிறைய மக்கள் நல்ல இருந்தாங்க எல்லாரும் நல்ல வர்றவேற்றாங்க ஆனால் ஒரு ப்ரோப்லெம் இந்த ஊர் ல சில பேருக்கு தாங்லிஷ் தெரியல அதனால அவங்க என்ன சொல்லுறாங்க னு புரியல அப்போ தான் எனக்கு தமிழ் ல பேசணும் னு தோனுச்சு அதுக்கு நல்ல ப்ராக்டிஸ் வேணும்னு நெனச்சேன் அதான் இப்போ இந்த வெப்சைட் ல ப்ராக்டிஸ் செஞ்சி பாக்குறேன்
-
-**Actual Output:** Error occurred
-
-**Result:** FAIL
-
----
-
-## Test 5
-
-**Input:** kaalai sapadu sapitaen ippoluthu thookam varugiradu
-
-**Expert Output:** காலை சாப்பாடு சாப்பிட்டேன் இப்போலுது தூக்கம் வருகிறது
-
-**Actual Output:** Error occurred
-
-**Result:** FAIL
-
----
-
-## Test 6
-
-**Input:** avan sonnadhu unmaiyana oru kadhai
-
-**Expert Output:** அவன் சொன்னது உண்மையான ஒரு கதை
-
-**Actual Output:** அவன் சொன்னது உண்மையான ஒரு கதை
+**Actual Output:** அங்கேய் நில்லு
 
 **Result:** PASS
 
 ---
 
-## Test 7
+## Pos_Fun_0007
 
-**Input:** nee vandhal naan pogamaten
+**Input:** maran thann athai seithaan
 
-**Expert Output:** நீ வந்தால் நான் போகமாட்டேன்
+**Expert Output:** மாறன் தான் அதை செய்தான்
 
-**Actual Output:** நீ வந்தால் நான் போகமாட்டேன்
-
-**Result:** PASS
-
----
-
-## Test 8
-
-**Input:** nee eppadi irukiraai?
-
-**Expert Output:** நீ எப்படி இருக்கிறாய்?
-
-**Actual Output:** நீ எப்படி இருக்கிறாய்?
+**Actual Output:** மாறன் தான் அதை செய்தான்
 
 **Result:** PASS
 
 ---
 
-## Test 10
+## Pos_Fun_0008
 
-**Input:** inge vaa
+**Input:** keerthi ithai seivan
 
-**Expert Output:** இங்கே வா
+**Expert Output:** கீர்த்தி இதை செய்வான்
 
-**Actual Output:** இங்கே வா
-
-**Result:** PASS
-
----
-
-## Test 9
-
-**Input:** nee eppoluthu varuvai?
-
-**Expert Output:** நீ எப்போலுது வருவாய்?
-
-**Actual Output:** Error occurred
-
-**Result:** FAIL
-
----
-
-## Test 11
-
-**Input:** thayavu seithu ange sellavum
-
-**Expert Output:** தயவு செய்து அங்கே செல்லவும்
-
-**Actual Output:** தயவு செய்து அங்கே செல்லவும்
+**Actual Output:** கீர்த்தி இதை செய்வான்
 
 **Result:** PASS
 
 ---
 
-## Test 12
+## Pos_Fun_0009
 
-**Input:** da enna panre?
+**Input:** konjam uthavi seyvirgalaa?
 
-**Expert Output:** டா என்ன பண்றே?
+**Expert Output:** கொஞ்சம் உதவி செய்வீர்களா?
 
-**Actual Output:** Error occurred
-
-**Result:** FAIL
-
----
-
-## Test 13
-
-**Input:** naan pakkalam nu nenaichean
-
-**Expert Output:** நான் பக்கலம் னு நெனச்சேன்
-
-**Actual Output:** Error occurred
-
-**Result:** FAIL
-
----
-
-## Test 14
-
-**Input:** naan John udan pesuvaen
-
-**Expert Output:** நான் ஜான் உடன் பேசுவேன்
-
-**Actual Output:** நான் ஜான் உடன் பேசுவேன்
+**Actual Output:** கொஞ்சம் உதவி செய்வீர்களா?
 
 **Result:** PASS
 
 ---
 
-## Test 15
+## Pos_Fun_0010
 
-**Input:** computer la work pannuren
+**Input:** naan niththira kollappogiren
 
-**Expert Output:** கம்ப்யூட்டர் ல வொர்க் பண்ணுறேன்
+**Expert Output:** நான் நித்திரை கொள்ளப்போகிறேன்
 
-**Actual Output:** Error occurred
-
-**Result:** FAIL
-
----
-
-## Test 16
-
-**Input:** enakku 5 books irukku
-
-**Expert Output:** எனக்கு 5 புக்ஸ் இருக்கு
-
-**Actual Output:** Error occurred
-
-**Result:** FAIL
-
----
-
-## Test 18
-
-**Input:** naan vanthen, pathen, jeyithen
-
-**Expert Output:** நான் வந்தேன், பத்தேன், ஜெயித்தேன்
-
-**Actual Output:** Error occurred
-
-**Result:** FAIL
-
----
-
-## Test 17
-
-**Input:** kaalai 6 manikku elunthiruppean
-
-**Expert Output:** காலை 6 மணிக்கு எழுந்திருப்பேன்
-
-**Actual Output:** Error occurred
-
-**Result:** FAIL
-
----
-
-## Test 19
-
-**Input:** romba nandri!
-
-**Expert Output:** ரொம்ப நன்றி!
-
-**Actual Output:** ரொம்ப நன்றி!
+**Actual Output:** நான் நித்திரை கொள்ளப்போகிறேன்
 
 **Result:** PASS
 
 ---
 
-## Test 20
+## Pos_Fun_0011
 
-**Input:** January 15 andru naan vandhen
+**Input:** methuvaka vaa
 
-**Expert Output:** ஜனவரி 15 அன்று நான் வந்தேன்
+**Expert Output:** மெதுவாக வா
 
-**Actual Output:** Error occurred
+**Actual Output:** மெதுவாக வா
 
-**Result:** FAIL
-
----
-
-## Test 21
-
-**Input:** vanakkam sir
-
-**Expert Output:** வணக்கம் சர்
-
-**Actual Output:** Error occurred
-
-**Result:** FAIL
+**Result:** PASS
 
 ---
 
-## Test 22
+## Pos_Fun_0012
 
-**Input:** thaayavu seithu udhavi seyyunga
+**Input:** naan nalakku poven
 
-**Expert Output:** தாயவு செய்து உதவி செய்யுங்க
+**Expert Output:** நான் நாளைக்கு போவேன்
 
-**Actual Output:** Error occurred
+**Actual Output:** நான் நாளைக்கு போவேன்
 
-**Result:** FAIL
-
----
-
-## Test 23
-
-**Input:** naan kaalai ezhunthathum fresh aagi sapadu sapittu office ku kelambuvaen
-
-**Expert Output:** நான் காலை எழுந்ததும் ஃப்ரெஷ் ஆகி சாப்பாடு சாப்பிட்டு ஒஃபிஸ் கு கெலம்புவேன்
-
-**Actual Output:** Error occurred
-
-**Result:** FAIL
+**Result:** PASS
 
 ---
 
-## Test 24
+## Pos_Fun_0013
 
-**Input:** netru oru nimisham matum theivam enai kaapattirunthal indru naan inge iruppaen illai
+**Input:** naangal pokamadom
 
-**Expert Output:** நெற்று ஒரு நிமிஷம் மட்டும் தெய்வம் எனை காப்பாட்டிருந்தால் இன்று நான் இங்கே இருப்பேன் இல்லை
+**Expert Output:** நாங்கள் போகமாடோம்
 
-**Actual Output:** Error occurred
+**Actual Output:** நாங்கள் போகமாடோம்
+
+**Result:** PASS
+
+---
+
+## Pos_Fun_0014
+
+**Input:** romba romba sandhoshama naan iruken
+
+**Expert Output:** ரொம்ப ரொம்ப சந்தோஷமா நான் இருக்கேன்
+
+**Actual Output:** ரொம்ப ரொம்ப சந்தோஷமா நான் இருக்கேன்
+
+**Result:** PASS
+
+---
+
+## Pos_Fun_0015
+
+**Input:** purinjuthu naan paaththukolluren
+
+**Expert Output:** புரிஞ்சுது நான் பாத்துகொள்ளுறேன்
+
+**Actual Output:** புரிஞ்சுது நான் பாத்துகொள்ளுறேன்
+
+**Result:** PASS
+
+---
+
+## Pos_Fun_0016
+
+**Input:** vanakkam    en   peyar kumar
+
+**Expert Output:** வணக்கம்    என்   பெயர் குமார்
+
+**Actual Output:** வணக்கம்    என்   பெயர் குமார்
+
+**Result:** PASS
+
+---
+
+## Pos_Fun_0017
+
+**Input:** naan padam paarka nalaikku pokiren yarum vaaringala?
+
+**Expert Output:** நான் படம் பார்க்க நாளைக்கு போகிறேன் யாரும் வாரீங்களா?
+
+**Actual Output:** நான் படம் பார்க்க நாளைக்கு போகிறேன் யாரும் வாரீங்களா?
+
+**Result:** PASS
+
+---
+
+## Pos_Fun_0018
+
+**Input:** naanum unnoda nadanthu vara virumbukiren nee pora idathukku
+
+**Expert Output:** நானும் உன்னோட நடந்து வர விரும்புகிறேன் நீ போற இடத்துக்கு
+
+**Actual Output:** நானும் உன்னோட நடந்து வர விரும்புகிறேன் நீ போற இடத்துக்கு
+
+**Result:** PASS
+
+---
+
+## Pos_Fun_0019
+
+**Input:** Eppadi Sugam? romba naal aachu paathu
+
+**Expert Output:** எப்படி சுகம்? ரொம்ப நாள் ஆச்சு பாத்து
+
+**Actual Output:** எப்படி சுகம்? ரொம்ப நாள் ஆச்சு பாத்து
+
+**Result:** PASS
+
+---
+
+## Pos_Fun_0020
+
+**Input:** Kaalai vanakkam, nallaa thoongineengala?
+
+**Expert Output:** காலை வணக்கம், நல்லா தூங்கினீங்களா?
+
+**Actual Output:** காலை வணக்கம், நல்லா தூங்கினீங்களா?
+
+**Result:** PASS
+
+---
+
+## Pos_Fun_0021
+
+**Input:** suriyan kilakl uthikkum merkil maraindhu pogum
+
+**Expert Output:** சூரியன் கிழக்கில் உதிக்கும் மேற்கில் மறைந்து போகும்
+
+**Actual Output:** சூரியன் கிழக்கில் உதிக்கும் மேற்கில் மறைந்து போகும்
+
+**Result:** PASS
+
+---
+
+## Pos_Fun_0022
+
+**Input:** viduda machan ellam pathukalam
+
+**Expert Output:** விடுடா மச்சான் எல்லாம் பாத்துக்கலாம்
+
+**Actual Output:** விடுடா மச்சான் எல்லாம் பாத்துக்கலாம்
+
+**Result:** PASS
+
+---
+
+## Pos_Fun_0023
+
+**Input:** bayapadaadha, naan irukken unkku
+
+**Expert Output:** பயப்படாத, நான் இருக்கேன் உனக்கு
+
+**Actual Output:** பயப்படாத, நான் இருக்கேன் உனக்கு
+
+**Result:** PASS
+
+---
+
+## Pos_Fun_0024
+
+**Input:** N/A
+
+**Expert Output:** N/A
+
+**Actual Output:** Test timeout - input too long
 
 **Result:** FAIL
 

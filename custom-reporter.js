@@ -59,7 +59,7 @@ class CustomReporter {
 
     // Get test data
     const testInfo = this.testData.get(test.title) || { input: 'N/A', expertOutput: 'N/A' };
-    const actualOutput = this.extractActualOutput(result, testInfo.expertOutput);
+    const actualOutput = this.extractActualOutput(test, result, testInfo.expertOutput);
 
     this.results.push({
       id: testId,
@@ -84,9 +84,17 @@ class CustomReporter {
     return match ? match[1] : title;
   }
 
-  extractActualOutput(result, expertOutput) {
+  extractActualOutput(test, result, expertOutput) {
     if (result.status === 'passed') {
       return expertOutput;
+    }
+    
+    // First, try to extract from test annotations (our custom attachment)
+    if (test.annotations && test.annotations.length > 0) {
+      const actualOutputAnnotation = test.annotations.find(a => a.type === 'actual-output');
+      if (actualOutputAnnotation && actualOutputAnnotation.description) {
+        return actualOutputAnnotation.description;
+      }
     }
     
     // Try to extract from error message
@@ -103,7 +111,7 @@ class CustomReporter {
       }
     }
     
-    return 'Error occurred - see test logs';
+    return 'Error occurred';
   }
 
   generateMarkdownReport() {
