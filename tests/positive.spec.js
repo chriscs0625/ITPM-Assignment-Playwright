@@ -33,168 +33,168 @@ async function runTest(page, testInfo, input, expectedOutput) {
 
 test('Pass_IO_01: Simple sentence conversion', async ({ page }, testInfo) => {
   await runTest(page, testInfo,
-    'nan pogiren mela mela',
-    'நன் போகிறேன் மேல மேல'
+    'naan innikku market pogiren',
+    'நான் இன்னிக்கு மார்கெட் போகிறேன்'
   );
 });
 
 test('Pass_IO_02: Question sentence conversion', async ({ page }, testInfo) => {
   await runTest(page, testInfo,
-    'naliku nangal kovilukku povomo',
-    'நாளைக்கு நங்கள் கோவிலுக்கு போவோமோ'
+    'nee eppo office varuva',
+    'நீ எப்போ ஆபிஸ் வருவ'
   );
 });
 
 test('Pass_IO_03: Past tense sentence', async ({ page }, testInfo) => {
   await runTest(page, testInfo,
-    'nan nethu veetukku ponen',
-    'நன் நேத்து வீட்டுக்கு போனேன்'
+    'avan nethu book padichchaan',
+    'அவன் நேத்து புக் படிச்சான்'
   );
 });
 
 test('Pass_IO_04: Daily activity sentence', async ({ page }, testInfo) => {
   await runTest(page, testInfo,
-    'avan padikka pogiran',
-    'அவன் படிக்க போகிறான்'
+    'ava kaalai coffee kudikkiraa',
+    'அவ காலை காபி குடிக்கிறா'
   );
 });
 
 test('Pass_IO_05: Knowledge quote', async ({ page }, testInfo) => {
   await runTest(page, testInfo,
-    'arivu selvathilum periyathu',
-    'அறிவு செல்வத்திலும் பெரியது'
+    'padippu vazhkaikkku alaghu',
+    'படிப்பு வாழ்கைக்கு அலகு'
   );
 });
 
 test('Pass_IO_06: School sentence', async ({ page }, testInfo) => {
   await runTest(page, testInfo,
-    'naan pallikku selgiren',
-    'நான் பள்ளிக்கு செல்கிறேன்'
+    'makkal school bus la povanga',
+    'மக்கள் ஸ்கூல் பஸ் ல போவாங்க'
   );
 });
 
 test('Pass_IO_07: Thirukkural sentence', async ({ page }, testInfo) => {
   await runTest(page, testInfo,
-    'karka kasadara karpavai katrapin nirka atharku thaga',
-    'கற்க கசடற கற்பவை கற்றபின் நிற்க அதற்கு தக'
+    'iniyavai kooradhal karama inizhdhavai kooradhal saram',
+    'இனியவை கூறதல் காரம இனிழ்தவை கூறதல் சாரம்'
   );
 });
 
 test('Pass_IO_08: Wisdom sentence', async ({ page }, testInfo) => {
   await runTest(page, testInfo,
-    'buththi ulla manidhan vettri kaanbadhillai',
-    'புத்தி உள்ள மனிதன் வெற்றி காண்பதில்லை'
+    'nalla manasu nalla vazhi kaattum',
+    'நல்ல மனசு நல்ல வழி காட்டும்'
   );
 });
 
 test('Pass_IO_09: Poetic comparison', async ({ page }, testInfo) => {
   await runTest(page, testInfo,
-    'avanoda mugam minnal maari irundhathu',
-    'அவனோட முகம் மின்னல் மாறி இருந்தது'
+    'ava sirippu poo maari azhaga irundhadhu',
+    'அவ சிரிப்பு பூ மாறி அழக இருந்தது'
   );
 });
 
 test('Pass_IO_10: Silence expression', async ({ page }, testInfo) => {
   await runTest(page, testInfo,
-    'mounathin satham romba adhigam',
-    'மௌனத்தின் சத்தம் ரொம்ப அதிகம்'
+    'kaaththu adikka yaarum illai',
+    'காத்து அடிக்க யாரும் இல்லை'
   );
 });
 
 test('Pass_IO_11: Dream sentence', async ({ page }, testInfo) => {
   await runTest(page, testInfo,
-    'kanavu pola vazhkkai irukku',
-    'கனவு போல வாழ்க்கை இருக்கு'
+    'en kanavu nanaivagum endru nambugiren',
+    'என் கனவு நனைவகும் என்று நம்புகிறேன்'
   );
 });
 
 test('Pass_IO_12: Emotional sentence', async ({ page }, testInfo) => {
   await runTest(page, testInfo,
-    'unnai ninaithale manam santhosham',
-    'உன்னை நினைத்தாலே மனம் சந்தோசம்'
+    'unakku pidiccha saapadu naan seidhuren',
+    'உனக்கு பிடிச்ச சாப்பாடு நான் செய்துறேன்'
   );
 });
 
 test('Pass_IO_13: Bharathiyar line', async ({ page }, testInfo) => {
   await runTest(page, testInfo,
-    'suttum vizhich sudar thaan kannamma',
-    'சுட்டும் விழித் சுடர் தான் கண்ணம்மா'
+    'achcham enbadhu madamaiyada anjaadhe anjaadhe',
+    'அச்சம் என்பது மடமையடா அஞ்சாதே அஞ்சாதே'
   );
 });
 
 test('Pass_IO_14: Nature description', async ({ page }, testInfo) => {
   await runTest(page, testInfo,
-    'vaanathil natchathiram minnikondirukkirathu',
-    'வானத்தில் நட்சத்திரம் மின்னிக்கொண்டிருக்கிறது'
+    'kadal alai adhiraadhi kondirukkudhu',
+    'கடல் அலை அதிராதி கொண்டிருக்குது'
   );
 });
 
 test('Pass_IO_15: Rain sentence', async ({ page }, testInfo) => {
   await runTest(page, testInfo,
-    'mazhai peyyudhu',
-    'மழை பெய்யுது'
+    'innaikku megam moodi irukku',
+    'இன்னைக்கு மேகம் மூடி இருக்கு'
   );
 });
 
 test('Pass_IO_16: Simple question', async ({ page }, testInfo) => {
   await runTest(page, testInfo,
-    'nee enga pora',
-    'நீ எங்க போற'
+    'unakku pasikudha',
+    'உனக்கு பசிக்குதா'
   );
 });
 
 test('Pass_IO_17: Time question', async ({ page }, testInfo) => {
   await runTest(page, testInfo,
-    'ippa mani enna',
-    'இப்ப மணி என்ன'
+    'train eppo varum',
+    'ட்ரைன் எப்போ வரும்'
   );
 });
 
 test('Pass_IO_18: Arrival question', async ({ page }, testInfo) => {
   await runTest(page, testInfo,
-    'avargal nalai varuvargala',
-    'அவர்கள் நாளை வருவார்களா'
+    'amma veetla irukkangala',
+    'அம்மா வீட்ல இருக்காங்களா'
   );
 });
 
 test('Pass_IO_19: Proverb conversion', async ({ page }, testInfo) => {
   await runTest(page, testInfo,
-    'kazhudhaikku theriyuma karpoora vaasanai',
-    'கழுதைக்கு தெரியுமா கற்பூர வாசனை'
+    'kai viralukku naduvil idaivelai irukku',
+    'கை விரலுக்கு நடுவில் இடைவெளை இருக்கு'
   );
 });
 
 test('Pass_IO_20: Effort proverb', async ({ page }, testInfo) => {
   await runTest(page, testInfo,
-    'uzhaippu vettrikku vazhi',
-    'உழைப்பு வெற்றிக்கு வழி'
+    'kashtapattu seidhaal kaappadalam',
+    'கஷ்டப்பட்டு செய்தால் காப்பாடலம்'
   );
 });
 
 test('Pass_IO_21: Morning sentence', async ({ page }, testInfo) => {
   await runTest(page, testInfo,
-    'kaalaiyil suriyan udhikkirathu',
-    'காலையில் சூரியன் உதிக்கிறது'
+    'kaalai ezhuvadhukku alarm vekkanum',
+    'காலை எழுவதுக்கு அலாரம் வெக்கணும்'
   );
 });
 
 test('Pass_IO_22: Food appreciation', async ({ page }, testInfo) => {
   await runTest(page, testInfo,
-    'amma samayal romba nallaa irukku',
-    'அம்மா சமையல் ரொம்ப நல்லா இருக்கு'
+    'biryani saapadurathukku romba pudikkum',
+    'பிரியாணி சாப்பிடுறதுக்கு ரொம்ப புடிக்கும்'
   );
 });
 
 test('Pass_IO_23: Work sentence', async ({ page }, testInfo) => {
   await runTest(page, testInfo,
-    'avan velaiyai nalla seithan',
-    'அவன் வேலையை நல்ல செய்தேன்'
+    'naan project mudichchu submit panniten',
+    'நான் ப்ரொஜெக்ட் முடிச்சு சப்மிட் பண்ணிட்டேன்'
   );
 });
 
 test('Pass_IO_24: Ownership question', async ({ page }, testInfo) => {
   await runTest(page, testInfo,
-    'ungalukku sondhamanathu ondru aana matravargal adhigam payanpaduthuvargal',
-    'உங்களுக்கு சொந்தமானது ஒன்று ஆனா மற்றவர்கள் அதிகம் பயன்படுத்துவார்கள்'
+    'idhu en mobile aana ella friendsum use pannuvanga',
+    'இது என் மொபைல் ஆனா எல்லா ஃப்ரண்ட்ஸம் யூஸ் பண்ணுவாங்க'
   );
 });
