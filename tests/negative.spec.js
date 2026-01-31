@@ -37,70 +37,70 @@ async function runTest(page, testInfo, input, expectedOutput, shouldFail = true)
 
 test('Fail_IO_01: Invalid special characters', async ({ page }, testInfo) => {
   await runTest(page, testInfo,
-    '@#$%^&*()',
-    'தமிழ்'
+    '!@#$%^&*()_+',
+    'சிறப்பு எழுத்துக்கள்'
   );
 });
 
 test('Fail_IO_02: Empty input', async ({ page }, testInfo) => {
   await runTest(page, testInfo,
     '',
-    'வெற்று'
+    'காலி'
   );
 });
 
 test('Fail_IO_03: Numbers only', async ({ page }, testInfo) => {
   await runTest(page, testInfo,
-    '123456789',
-    'ஒன்று இரண்டு'
+    '987654321',
+    'எண்கள் மட்டும்'
   );
 });
 
 test('Fail_IO_04: Wrong language input', async ({ page }, testInfo) => {
   await runTest(page, testInfo,
-    'hello world testing',
-    'ஹலோ உலகம்'
+    'good morning everyone',
+    'குட் மார்னிங்'
   );
 });
 
 test('Fail_IO_05: Mixed invalid characters', async ({ page }, testInfo) => {
   await runTest(page, testInfo,
-    'test@123#abc',
-    'தமிழ்'
+    'data@456#xyz',
+    'தவறான உள்ளீடு'
   );
 });
 
 test('Fail_IO_06: Very long invalid string', async ({ page }, testInfo) => {
   await runTest(page, testInfo,
-    'x'.repeat(1000),
-    'தமிழ்'
+    'a'.repeat(1500),
+    'நீண்ட சரம்'
   );
 });
 
 test('Fail_IO_07: SQL injection attempt', async ({ page }, testInfo) => {
   await runTest(page, testInfo,
-    "SELECT * FROM users; DROP TABLE users;",
-    'தமிழ்'
+    "DELETE FROM database WHERE id=1;",
+    'தரவுத்தள தாக்குதல்'
   );
 });
 
 test('Fail_IO_08: Script injection attempt', async ({ page }, testInfo) => {
   await runTest(page, testInfo,
-    '<script>alert("test")</script>',
-    'தமிழ்'
+    '<img src=x onerror=alert(1)>',
+    'ஸ்கிரிப்ட் தாக்குதல்'
   );
 });
 
 test('Fail_IO_09: Only spaces', async ({ page }, testInfo) => {
   await runTest(page, testInfo,
-    '     ',
-    'தமிழ்'
+    '          ',
+    'வெற்றிடம்'
   );
 });
 
 test('Fail_IO_10: Invalid Unicode characters', async ({ page }, testInfo) => {
   await runTest(page, testInfo,
-    '\u0000\u0001\u0002',
-    'தமிழ்'
+    '\uFFFD\uFFFE\uFFFF',
+    'தவறான யூனிகோட்'
   );
 });
